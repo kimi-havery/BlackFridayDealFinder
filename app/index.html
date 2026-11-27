@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ブラックフライデー本物値引き図鑑 2026 — 実測ディール24件</title>
+<meta name="description" content="Amazon ブラックフライデーとビックカメラのブラックフライデーから、価格を1件ずつ確かめた本物の値引きだけを集めた図鑑。過去最安かどうかも根拠つきで示します。">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">BLACK FRIDAY 2026 · 11/27 先行セール開始</p>
+  <h1>ブラックフライデー本物値引き図鑑</h1>
+  <p class="lede">「何%引き」の見出しだけでは分からない。本当に安いのか、セール前の値段と比べて1件ずつ確かめた24件だけを載せています。過去最安かどうかも、根拠と一緒に示します。</p>
+  <div class="summary" id="summary"></div>
+  <p class="checked-line">価格確認：<span id="checked-at"></span>（日本時間） · Amazon 先行セール 11/27–11/29、本セール 11/30–12/7 · ビックカメラ 11/13–11/30</p>
+</header>
+
+<main>
+  <section class="controls" aria-label="検索とフィルター">
+    <input id="search" type="search" placeholder="商品名で検索（例：Anker、イヤホン、掃除機）" aria-label="商品名で検索">
+    <div class="chips" id="category-chips" aria-label="カテゴリ"></div>
+    <div class="selects">
+      <label>ストア
+        <select id="store-filter">
+          <option value="all">すべて</option>
+          <option value="Amazon">Amazon</option>
+          <option value="ビックカメラ">ビックカメラ</option>
+        </select>
+      </label>
+      <label>割引率
+        <select id="discount-filter">
+          <option value="0">すべて</option>
+          <option value="20">20%以上</option>
+          <option value="30">30%以上</option>
+          <option value="40">40%以上</option>
+          <option value="50">50%以上</option>
+        </select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="signal-filter"> 過去最安だけ
+      </label>
+      <label>並び替え
+        <select id="sort">
+          <option value="discount">割引率が高い順</option>
+          <option value="saving">値引き額が大きい順</option>
+          <option value="priceAsc">価格が安い順</option>
+          <option value="priceDesc">価格が高い順</option>
+        </select>
+      </label>
+    </div>
+    <p class="result-count" id="result-count"></p>
+  </section>
+
+  <section class="legend" aria-label="見方の説明">
+    <span><b class="signal signal-new-low">過去最安</b> セール前の値段や前回の大型セールより安い、今回の底値</span>
+    <span><b class="signal signal-strong">大幅値引き</b> セール前より 20%以上の値引き</span>
+    <span><b class="signal signal-routine">ふつうのセール</b> 割引は小さいか、ポイント込みだとセール前とほぼ同じ</span>
+  </section>
+
+  <section class="deal-list" id="deal-list" aria-live="polite"></section>
+
+  <footer class="method">
+    <h2>この図鑑の確かめ方</h2>
+    <ul>
+      <li>セール価格は、Amazon ブラックフライデー先行セール（11/27 開始）とビックカメラのブラックフライデー（11/13–11/30）の発表・商品ページ・報道で確認したものです。</li>
+      <li>「通常価格」は、セール前の値段を優先しています。Anker 製品は 11/24 時点の Amazon 表示価格、オーディオ製品は FUNQ が 11/27 8:00 に商品ページで確認した 11/24 時点の価格、ビックカメラ製品は通常販売価格です。発表が割引率だけの製品は、メーカー希望小売価格を「セール価格 ÷ (1 − 割引率)」で算出し、10円単位に丸めています。</li>
+      <li>「過去最安」は、発売以来の最安値と発表されたもの、または 10月のプライム感謝祭より安いものを指します。「見出しの割引率」と「セール前の値段との差」が違う場合は、両方を証拠に書いています。</li>
+      <li>価格は変動します。買う前に、必ずリンク先の販売ページで最新の価格と在庫を確認してください。この図鑑のリンクにアフィリエイトは含まれていません。</li>
+    </ul>
+    <p class="credit">ブラックフライデー本物値引き図鑑 2026 · 価格確認 2026-11-27 16:48 JST · Amazon およびビックカメラは各社の商標です</p>
+  </footer>
+</main>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
