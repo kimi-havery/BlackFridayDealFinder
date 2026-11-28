@@ -1,8 +1,8 @@
 # ブラックフライデー本物値引き図鑑 2026
 
-![bounty](https://make.fun/badge/black-friday-deal-finder-01.svg)
-![rank](https://make.fun/badge/black-friday-deal-finder-01/kimi-havery/BlackFridayDealFinder/rank.svg)
-![reward](https://make.fun/badge/black-friday-deal-finder-01/kimi-havery/BlackFridayDealFinder/reward.svg)
+[![bounty](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01.svg)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/kimi-havery/BlackFridayDealFinder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/kimi-havery/BlackFridayDealFinder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
 
 Amazon ブラックフライデー（先行セール 11/27–11/29、本セール 11/30–12/7）とビックカメラのブラックフライデー（11/13–11/30）から、価格を1件ずつ確かめた本物の値引きだけを集めた静的サイト。24件のディールを掲載し、検索・カテゴリ・ストア・割引率・過去最安で絞り込める。
 
